@@ -2,7 +2,6 @@
 
 Trường Đại học Thăng Long — Khoa Công nghệ thông tin  
 Ngôn ngữ: **C++ (C++17)**  
-Kế hoạch hoàn thiện: **31/12/2026 – 01/01/2027**
 
 ## 1. Thành viên nhóm & phân công (GitHub Issues)
 
