@@ -1,0 +1,17 @@
+# Build outputs
+*.exe
+*.o
+*.out
+*.app
+maze_app
+test_runner
+
+# IDE / OS
+.vscode/
+*.layout
+*.depend
+*.cbp.bak
+bin/
+obj/
+Thumbs.db
+.DS_Store
