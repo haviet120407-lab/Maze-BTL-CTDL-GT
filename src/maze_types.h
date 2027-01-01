@@ -1,4 +1,5 @@
 #pragma once
+#include <array>
 #include <string>
 #include <vector>
 
@@ -43,8 +44,15 @@ struct PathResult {
     std::vector<std::vector<bool>> visited; // Danh dau o da khao sat
 };
 
+// Hang so 4 huong di chuyen (khong di cheo):
+//   0 = U (-1, 0) Len | 1 = D (1, 0) Xuong | 2 = L (0, -1) Trai | 3 = R (0, 1) Phai
+constexpr int DIR_DR[4] = {-1, 1, 0, 0};
+constexpr int DIR_DC[4] = {0, 0, -1, 1};
+constexpr char DIR_CHAR[4] = {'U', 'D', 'L', 'R'};
+
+// Thu tu duyet mac dinh: RDLU (Phai -> Xuong -> Trai -> Len)
+constexpr std::array<int, 4> DEFAULT_DIR_ORDER = {3, 1, 2, 0};
+
 // Quy uoc hien thi tren ban do ket qua:
 //   'S' = xuat phat | 'E' = dich | '#' = tuong | '.' = chua xet
 //   '*' = thuoc duong di cuoi cung | '+' = da khao sat nhung KHONG thuoc duong di
-// Huong di chuyen 4 huong (khong di cheo):
-//   U = (-1, 0) Len | D = (1, 0) Xuong | L = (0, -1) Trai | R = (0, 1) Phai
